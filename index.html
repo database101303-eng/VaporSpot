@@ -51,20 +51,19 @@
     <section class="ticker" aria-label="Brand statement"><div class="ticker-track"><span>OWN YOUR EVERYDAY</span><b>✳</b><span>BUILT FOR THE STREETS</span><b>✳</b><span>ESTANCIA, ILOILO</span><b>✳</b><span>OWN YOUR EVERYDAY</span><b>✳</b><span>BUILT FOR THE STREETS</span><b>✳</b></div></section>
 
 
-    <section class="live-products-section" id="live-store-products"><div class="live-products-head"><div><p class="eyebrow">02 / LIVE STORE CATALOG</p><h2>Latest <em>drops.</em></h2></div><a class="text-link" href="order.html">SHOP THE COLLECTION ↗</a></div><div id="live-products" class="live-products-grid"><p class="live-empty">Loading current collection…</p></div></section>
     <section class="section collection-section" id="collections">
       <div class="section-heading reveal"><div><p class="eyebrow">01 / THE STORE EDIT</p><h2>Find your<br><em>everyday uniform.</em></h2></div><p class="section-intro">Explore the different sides of Vapor Spot. A curated mix of clothing, streetwear and the details that complete your look.</p></div>
       <!-- CATEGORY PHOTOS: connected to the supplied pictures folder. -->
       <div class="category-grid">
-        <a class="category-card category-large reveal" href="#clothing"><img data-photo="pictures/813901328_122294616620059466_522475741462079061_n.jpg" alt="Streetwear fashion editorial" loading="lazy"><span class="card-index">01 — 04</span><div class="category-info"><span>THE EVERYDAY ESSENTIALS</span><h3>Clothing <b>↗</b></h3></div></a>
-        <a class="category-card reveal" href="#clothing"><img data-photo="pictures/814575152_122294614832059466_5207917474777859004_n.jpg" alt="Contemporary street style" loading="lazy"><span class="card-index">02 — 04</span><div class="category-info"><span>MAKE A STATEMENT</span><h3>Streetwear <b>↗</b></h3></div></a>
-        <a class="category-card reveal" href="#clothing"><img data-photo="pictures/855503828_122299945268059466_5019091587249821579_n.jpg" alt="Minimal everyday apparel" loading="lazy"><span class="card-index">03 — 04</span><div class="category-info"><span>THE FINISHING TOUCH</span><h3>Accessories <b>↗</b></h3></div></a>
-        <a class="category-card reveal" href="#clothing"><img data-photo="pictures/903612857_122303361200059466_4154983222789508648_n.jpg" alt="Clothing store editorial" loading="lazy"><span class="card-index">04 — 04</span><div class="category-info"><span>FROM THE GROUND UP</span><h3>Footwear <b>↗</b></h3></div></a>
+        <a class="category-card category-large reveal" href="#shop-products" data-category="Clothing"><img data-photo="pictures/813901328_122294616620059466_522475741462079061_n.jpg" alt="Streetwear fashion editorial" loading="lazy"><span class="card-index">01 — 04</span><div class="category-info"><span>THE EVERYDAY ESSENTIALS</span><h3>Clothing <b>↗</b></h3></div></a>
+        <a class="category-card reveal" href="#shop-products" data-category="Streetwear"><img data-photo="pictures/814575152_122294614832059466_5207917474777859004_n.jpg" alt="Contemporary street style" loading="lazy"><span class="card-index">02 — 04</span><div class="category-info"><span>MAKE A STATEMENT</span><h3>Streetwear <b>↗</b></h3></div></a>
+        <a class="category-card reveal" href="#shop-products" data-category="Accessories"><img data-photo="pictures/855503828_122299945268059466_5019091587249821579_n.jpg" alt="Minimal everyday apparel" loading="lazy"><span class="card-index">03 — 04</span><div class="category-info"><span>THE FINISHING TOUCH</span><h3>Accessories <b>↗</b></h3></div></a>
+        <a class="category-card reveal" href="#shop-products" data-category="Footwear"><img data-photo="pictures/903612857_122303361200059466_4154983222789508648_n.jpg" alt="Clothing store editorial" loading="lazy"><span class="card-index">04 — 04</span><div class="category-info"><span>FROM THE GROUND UP</span><h3>Footwear <b>↗</b></h3></div></a>
       </div>
     </section>
 
     <section class="gallery-section" id="clothing">
-      <div class="gallery-top section-heading reveal"><div><p class="eyebrow">02 / VISUAL DIRECTORY</p><h2>The latest<br><em>lookbook.</em></h2></div><div class="gallery-controls"><span class="gallery-count"><b id="gallery-current">01</b> / <span id="gallery-total">05</span></span><button class="round-btn" id="gallery-prev" aria-label="Previous image">←</button><button class="round-btn" id="gallery-next" aria-label="Next image">→</button></div></div>
+      <div class="gallery-top section-heading reveal"><div><p class="eyebrow">02 / NEWLY UPLOADED COLLECTION</p><h2>Latest<br><em>lookbook.</em></h2></div><div class="gallery-controls"><span class="gallery-count"><b id="gallery-current">01</b> / <span id="gallery-total">05</span></span><button class="round-btn" id="gallery-prev" aria-label="Previous image">←</button><button class="round-btn" id="gallery-next" aria-label="Next image">→</button></div></div>
       <div class="gallery-viewport" id="gallery-viewport" tabindex="0" aria-label="Draggable visual collection gallery">
         <!-- GALLERY PHOTOS: connected to the supplied pictures folder. -->
         <div class="gallery-track" id="gallery-track">
@@ -79,21 +78,32 @@
       <p class="gallery-hint">DRAG TO EXPLORE <span>·</span> TAP AN IMAGE TO EXPAND</p>
     </section>
 
+    <section class="shop-products-section" id="shop-products">
+      <div class="shop-products-head"><div><p class="eyebrow">03 / SHOP THE COLLECTION</p><h2>Find your<br><em>next favorite.</em></h2><p class="shop-intro">Browse every available piece. Select a category or open a product for a closer look.</p></div></div>
+      <div class="shop-filter" id="shop-filter" aria-label="Filter products">
+        <button class="shop-filter-btn active" data-filter="All">All products</button><button class="shop-filter-btn" data-filter="Clothing">Clothing</button><button class="shop-filter-btn" data-filter="Streetwear">Streetwear</button><button class="shop-filter-btn" data-filter="Footwear">Footwear</button><button class="shop-filter-btn" data-filter="Accessories">Accessories</button>
+      </div>
+      <div id="shop-products-grid" class="shop-products-grid"><p class="shop-empty">Loading available products…</p></div>
+    </section>
+    <div class="product-quickview" id="product-quickview" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Product details">
+      <div class="quickview-backdrop" data-close-quickview></div><div class="quickview-panel"><button class="quickview-close" type="button" data-close-quickview aria-label="Close">×</button><div id="quickview-content"></div></div>
+    </div>
+
     <section class="manifesto">
       <!-- FEATURED EDITORIAL PHOTO: connected to the supplied pictures folder in css/style.css. -->
       <div class="manifesto-image" role="img" aria-label="Streetwear product display at Vapor Spot"></div><div class="manifesto-overlay"></div>
-      <div class="manifesto-content reveal"><p class="eyebrow">03 / THE VAPOR SPOT POINT OF VIEW</p><h2>Not just<br>what you <em>wear.</em><br>How you<br><span>show up.</span></h2><p>Good style is personal. Find the pieces that feel like you, make them your own, and take them everywhere.</p><a class="button button-light" href="#about">Get to know us <span>↘</span></a></div>
+      <div class="manifesto-content reveal"><p class="eyebrow">04 / THE VAPOR SPOT POINT OF VIEW</p><h2>Not just<br>what you <em>wear.</em><br>How you<br><span>show up.</span></h2><p>Good style is personal. Find the pieces that feel like you, make them your own, and take them everywhere.</p><a class="button button-light" href="#about">Get to know us <span>↘</span></a></div>
       <span class="manifesto-vertical">VAPOR SPOT — ESTANCIA</span>
     </section>
 
     <section class="about-section section" id="about">
       <!-- STORE PHOTO: connected to the supplied pictures folder. -->
       <div class="about-image reveal"><img data-photo="pictures/928221474_122306851538059466_6659812548314778316_n.jpg" alt="Vapor Spot clothing and footwear store interior" loading="lazy"><span class="image-tag">LOCAL ROOTS. EVERYDAY ENERGY.</span></div>
-      <div class="about-copy reveal"><p class="eyebrow">04 / ABOUT VAPOR SPOT</p><h2>Right here.<br><em>In your corner.</em></h2><p>Vapor Spot is a local retail destination in Purok 4, Brgy. Estancia, Iloilo. Bringing together clothing, streetwear and lifestyle retail in one neighborhood spot.</p><p>Drop by, explore the store and connect with us for the latest updates and in-store finds.</p><a class="text-link dark-link" href="https://www.facebook.com/VPRSPT/" target="_blank" rel="noopener noreferrer">Follow Vapor Spot on Facebook <span>↗</span></a><div class="about-signature">V<span>.</span>S <small>ESTANCIA, ILOILO</small></div></div>
+      <div class="about-copy reveal"><p class="eyebrow">05 / ABOUT VAPOR SPOT</p><h2>Right here.<br><em>In your corner.</em></h2><p>Vapor Spot is a local retail destination in Purok 4, Brgy. Estancia, Iloilo. Bringing together clothing, streetwear and lifestyle retail in one neighborhood spot.</p><p>Drop by, explore the store and connect with us for the latest updates and in-store finds.</p><a class="text-link dark-link" href="https://www.facebook.com/VPRSPT/" target="_blank" rel="noopener noreferrer">Follow Vapor Spot on Facebook <span>↗</span></a><div class="about-signature">V<span>.</span>S <small>ESTANCIA, ILOILO</small></div></div>
     </section>
 
     <section class="location-section" id="contact">
-      <div class="location-copy"><p class="eyebrow">05 / COME THROUGH</p><h2>Your next stop<br>is <em>right here.</em></h2><p class="location-lead">Visit Vapor Spot in Estancia, Iloilo. Have a question before dropping by? Give us a call or send us a message.</p>
+      <div class="location-copy"><p class="eyebrow">06 / COME THROUGH</p><h2>Your next stop<br>is <em>right here.</em></h2><p class="location-lead">Visit Vapor Spot in Estancia, Iloilo. Have a question before dropping by? Give us a call or send us a message.</p>
         <div class="contact-details">
           <a href="tel:+639198679213" class="contact-row"><span>PHONE</span><strong>0919 867 9213</strong><b>↗</b></a>
           <a href="https://www.facebook.com/profile.php?id=61551783999554" target="_blank" rel="noopener noreferrer" class="contact-row"><span>FACEBOOK</span><strong>Vapor Spot</strong><b>↗</b></a>
