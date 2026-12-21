@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Send an order request to VAPOR SPOT in Estancia, Iloilo. Choose shirt, jorts, slipper or cap sizes.">
+  <title>Order | VAPOR SPOT — Estancia, Iloilo</title>
+  <link rel="icon" type="image/jpeg" href="pictures/vaporspot.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/order.css">
+</head>
+<body class="order-page">
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Vapor Spot home"><span class="brand-mark">V<span>.</span>S</span><span class="brand-name">VAPOR<br>SPOT</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="index.html#collections">Collections</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+      <a class="nav-cta active" href="order.html">Order now <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="order-hero-image" aria-hidden="true"></div>
+      <div class="order-hero-shade"></div>
+      <div class="order-hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> VAPOR SPOT · ESTANCIA, ILOILO</p>
+        <h1>MAKE IT<br><em>YOURS.</em></h1>
+        <p>Choose your item, select your size, and send us your order request.</p>
+      </div>
+      <span class="order-hero-index">ORDER DESK / 01</span>
+    </section>
+
+    <section class="order-layout">
+      <div class="order-intro">
+        <p class="eyebrow">01 / ORDER REQUEST</p>
+        <h2>Find your<br><em>right fit.</em></h2>
+        <p>Fill in the details below. Your request will be prepared for you to send to Vapor Spot through our Facebook page. We’ll confirm availability and the final details with you.</p>
+        <div class="size-guide">
+          <p class="eyebrow">QUICK SIZE GUIDE</p>
+          <div class="size-guide-row"><span>SHIRTS · ₱350</span><strong>XS — S — M — L — XL — XXL</strong></div>
+          <div class="size-guide-row"><span>SLIPPERS · ₱350</span><strong>37 — 38 — 39 — 40 — 41 — 42 — 43 — 44 — 45</strong></div>
+          <div class="size-guide-row"><span>CAPS · ₱350</span><strong>S — M — L — XL</strong></div>
+          <div class="size-guide-row"><span>JORTS · ₱499</span><strong>S — M — L — XL</strong></div>
+        </div>
+      </div>
+
+      <form class="order-form" id="order-form">
+        <div class="form-heading"><span>V.S / ORDER FORM</span><span>FIELDS WITH * REQUIRED</span></div>
+        <label for="customer-name">YOUR NAME *</label>
+        <input id="customer-name" name="customerName" type="text" placeholder="Enter your full name" autocomplete="name" required>
+
+        <label for="customer-phone">CONTACT NUMBER *</label>
+        <input id="customer-phone" name="customerPhone" type="tel" placeholder="09XX XXX XXXX" autocomplete="tel" required>
+
+        <div class="product-picker" aria-labelledby="product-picker-title">
+          <div class="product-picker-heading">
+            <div><p class="eyebrow">PICK FROM OUR PHOTOS</p><h3 id="product-picker-title">Choose a product</h3></div>
+            <span class="product-picker-note" id="product-count">TAP A PHOTO TO SELECT</span>
+          </div>
+          <label for="item-category">SELECT PRODUCT TYPE *</label>
+          <select id="item-category" name="category" required>
+            <option value="">Choose product type</option>
+            <option value="Shirt">Shirt — ₱350</option>
+            <option value="Caps">Caps — ₱350</option>
+            <option value="Slippers">Slippers — ₱350</option>
+            <option value="Jorts">Jorts — ₱499</option>
+          </select>
+          <div class="picker-filters" id="picker-filters" role="group" aria-label="Sort designs by product type">
+            <button type="button" class="filter-chip" data-filter="" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-filter="Shirt" aria-pressed="false">Shirt</button>
+            <button type="button" class="filter-chip" data-filter="Caps" aria-pressed="false">Caps</button>
+            <button type="button" class="filter-chip" data-filter="Slippers" aria-pressed="false">Slippers</button>
+            <button type="button" class="filter-chip" data-filter="Jorts" aria-pressed="false">Jorts</button>
+          </div>
+          <div class="product-grid" id="product-grid" aria-label="Available product design photos"></div>
+          <div class="selected-preview" id="selected-preview" hidden><img alt=""><div><strong></strong><small></small></div><button type="button" id="clear-design" aria-label="Clear selected design">✕</button></div>
+          <p class="selected-product" id="selected-product" aria-live="polite">No design selected yet. Pick a photo, or type an item name below.</p>
+        </div>
+
+        <label for="item-name">ITEM / DESIGN *</label>
+        <input id="item-name" name="itemName" type="text" placeholder="Choose a photo above or describe the item" required>
+
+        <label for="item-size">SELECT SIZE *</label>
+        <select id="item-size" name="size" required aria-describedby="size-help">
+          <option value="">Choose a size</option>
+        </select>
+        <small class="field-help" id="size-help">Choose a category to see its available size options. Select any photo to choose that design.</small>
+
+        <div class="form-row">
+          <div><label for="item-quantity">QUANTITY *</label><input id="item-quantity" name="quantity" type="number" min="1" max="20" value="1" required></div>
+          <div><label for="order-preference">PREFERENCE</label><select id="order-preference" name="preference"><option value="Pickup / in-store">Pickup / in-store</option><option value="Shipping">Shipping</option></select></div>
+        </div>
+
+        <fieldset class="delivery-fields" id="delivery-fields" hidden>
+          <legend>DELIVERY DETAILS *</legend>
+          <label for="del-street">STREET / PUROK / HOUSE NO. *</label>
+          <input id="del-street" type="text" placeholder="e.g. Purok 3, Rizal St." autocomplete="address-line1">
+          <div class="form-row">
+            <div><label for="del-barangay">BARANGAY *</label><input id="del-barangay" type="text" placeholder="Barangay" autocomplete="address-line2"></div>
+            <div><label for="del-city">TOWN / CITY *</label><input id="del-city" type="text" placeholder="e.g. Estancia" value="Estancia" autocomplete="address-level2"></div>
+          </div>
+          <div class="form-row">
+            <div><label for="del-province">PROVINCE *</label><input id="del-province" type="text" value="Iloilo" autocomplete="address-level1"></div>
+            <div><label for="del-landmark">LANDMARK</label><input id="del-landmark" type="text" placeholder="Near church, school, store..."></div>
+          </div>
+          <small class="field-help">Delivery fee and availability for your area will be confirmed by Vapor Spot.</small>
+        </fieldset>
+
+        <label for="order-notes">ADDITIONAL NOTES</label>
+        <textarea id="order-notes" name="notes" rows="4" placeholder="Color, style, or other details (optional)"></textarea>
+
+        <button class="button add-item-btn" type="button" id="add-item">+ Add this item to order</button>
+        <div class="order-list" id="order-list" hidden>
+          <p class="eyebrow">YOUR ORDER · <span id="order-count">0</span> ITEM(S)</p>
+          <ul id="order-items"></ul>
+          <div class="order-total"><span>TOTAL</span><strong id="order-total">₱0</strong></div>
+        </div>
+
+        <button class="button button-primary submit-order" type="submit">Prepare order request <span>↗</span></button>
+        <p class="form-disclaimer">Prices: shirts, caps and slippers ₱350 each; jorts ₱499 each. This is an order request, not a confirmed purchase. Vapor Spot will confirm stock and pickup or delivery arrangements.</p>
+        <div class="order-result" id="order-result" role="status" aria-live="polite" hidden>
+          <strong>Your order request is ready.</strong>
+          <p id="order-summary"></p>
+          <button type="button" class="button button-primary" id="copy-order">Copy order details <span>⧉</span></button>
+          <a class="facebook-order-link" id="messenger-link" href="https://www.facebook.com/profile.php?id=61551783999554" target="_blank" rel="noopener noreferrer">Open Messenger ↗</a>
+          <a class="facebook-order-link" href="https://www.facebook.com/profile.php?id=61551783999554" target="_blank" rel="noopener noreferrer">Open Vapor Spot Facebook <span>↗</span></a>
+          <small>Copy your order, open Messenger, then paste it into a message to send your request.</small>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><a class="footer-logo" href="index.html">VAPOR<br>SPOT<span>.</span></a><p>OWN YOUR EVERYDAY.<br>MAKE YOUR OWN WAY.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> VAPOR SPOT. ALL RIGHTS RESERVED.</span><span>MADE FOR ESTANCIA, ILOILO.</span><a href="https://www.facebook.com/VPRSPT/" target="_blank" rel="noopener noreferrer">FACEBOOK ↗</a></div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="js/order.js"></script>
+</body>
+</html>
